@@ -1,5 +1,3 @@
-# Ethereal-Image-Maker
-
 # 🌟 Ethereal Image Maker
 
 Transform any reference image or simple text description into a cinematic, high-fidelity still — automatically. No manual prompt engineering needed.
@@ -13,6 +11,16 @@ Transform any reference image or simple text description into a cinematic, high-
 [![Ethereal Image Maker — The Part Of AI Images Nobody Talks About](https://img.youtube.com/vi/Wc4FIaleYtk/maxresdefault.jpg)](https://youtu.be/Wc4FIaleYtk?si=gQYs00TH7qXC9ve9)
 
 👉 **[Watch on YouTube](https://youtu.be/Wc4FIaleYtk?si=gQYs00TH7qXC9ve9)**
+
+---
+
+## 🖼️ Sample Output
+
+![Before vs After](EtherealImageMakerCompare.jpeg)
+
+![Test Results 1](EtherealImageMakerTests1.jpeg)
+
+![Test Results 2](EtherealImageMakerTests2.jpeg)
 
 ---
 
